@@ -47,6 +47,7 @@ const Category = () => {
       if (!response.data.status || !response.data.data) {
         throw new Error('Invalid response format: Missing status or data');
       }
+      
       const { data } = response.data;
       setCategories(Array.isArray(data.data) ? data.data : []);
       setTotalPages(data.last_page || 1);
