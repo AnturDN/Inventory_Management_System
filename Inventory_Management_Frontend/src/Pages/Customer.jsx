@@ -97,6 +97,7 @@ const Customer = () => {
         setCustomerToDelete(null);
       }
     };
+    
     window.addEventListener('keydown', handleEscape);
     return () => window.removeEventListener('keydown', handleEscape);
   }, [isSubmitting]);
