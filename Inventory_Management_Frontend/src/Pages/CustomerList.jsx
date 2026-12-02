@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from 'react'
 
 const API_BASE_URL = import.meta.env.VITE_BASE_URL || 'http://192.168.0.231:8000/api/'
