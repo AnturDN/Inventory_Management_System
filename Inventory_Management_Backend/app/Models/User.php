@@ -28,7 +28,6 @@ class User extends Model
         'status' => 'boolean',
     ];
 
-    // Relationship: User belongs to Role
     public function role()
     {
         return $this->belongsTo(Role::class);
