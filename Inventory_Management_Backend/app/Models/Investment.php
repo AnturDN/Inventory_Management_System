@@ -10,6 +10,7 @@ class Investment extends Model
     use HasFactory;
 
     protected $fillable = [
+    
         'name', 'payment_type_id', 'amount', 'description',
         'user_id', 'image', 'deed_image', 'status'
     ];
