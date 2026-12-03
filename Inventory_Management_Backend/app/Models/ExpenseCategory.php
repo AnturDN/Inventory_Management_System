@@ -12,6 +12,7 @@ class ExpenseCategory extends Model
     protected $fillable = ['name', 'type', 'status'];
 
     protected $casts = [
+    
         'status' => 'boolean',
     ];
 
