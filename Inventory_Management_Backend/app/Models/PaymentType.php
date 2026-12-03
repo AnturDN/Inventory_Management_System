@@ -12,6 +12,7 @@ class PaymentType extends Model
     protected $fillable = ['name', 'type', 'logo', 'status'];
 
     protected $casts = [
+    
         'status' => 'boolean',
     ];
 
