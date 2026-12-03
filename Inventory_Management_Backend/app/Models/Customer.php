@@ -22,6 +22,7 @@ class Customer extends Model
     protected $casts = [
         'status' => 'boolean',
     ];
+    
     public function sells()
     {
         return $this->hasMany(Sell::class);
