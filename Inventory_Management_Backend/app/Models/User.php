@@ -32,7 +32,6 @@ class User extends Model
     {
         return $this->belongsTo(Role::class);
     }
-    // User.php
     public function expenses()
     {
         return $this->hasMany(Expense::class);
@@ -49,7 +48,5 @@ class User extends Model
     {
         return $this->hasMany(Transaction::class);
     }
-
-
 
 }
