@@ -17,5 +17,6 @@ class Brand extends Model
 
      protected $casts = [
         'status' => 'boolean',
+    
     ];
 }
